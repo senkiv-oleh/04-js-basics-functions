@@ -6,7 +6,13 @@
  * @returns {string} Example: "John" -> "Hello, John!", "" -> "Hello, Guest!"
  */
 
-  // TODO: Implement function declaration
+function greetUser(name) {
+  if (typeof name !== 'string' || name.trim() === '') {
+    return 'Hello, Guest!';
+  }
+
+  return `Hello, ${name}!`;
+}
 
 
 /**
@@ -17,7 +23,9 @@
  * @returns {number} Example: (3, 4) -> 12
  */
 
-  // TODO: Implement function expression
+const multiply = function (firstNumber, secondNumber) {
+  return firstNumber * secondNumber;
+};
 
 
 /**
@@ -28,7 +36,7 @@
  * @returns {number} Example: 3 -> 27
  */
 
-  // TODO: Implement arrow function
+const cube = (value) => value ** 3;
 
 
 /**
@@ -40,7 +48,12 @@
  * @returns {string} Example: (" john ", " doe ") -> "GREETING: JOHN DOE"
  */
 
-  // TODO: Implement function
+function formatGreeting(firstName, lastName) {
+  const formattedFirstName = (firstName ?? '').trim().toUpperCase();
+  const formattedLastName = (lastName ?? '').trim().toUpperCase();
+
+  return `GREETING: ${formattedFirstName} ${formattedLastName}`;
+}
 
 
 /**
@@ -50,8 +63,7 @@
  * @returns {boolean} Example: 5 -> true, -2 -> false, 0 -> false
  */
 
-
-  // TODO: Implement arrow function
+const isPositive = (number) => number > 0;
 
 
 /**
@@ -63,7 +75,9 @@
  * @returns {number} Example: (100) -> 120, (100, 0.1) -> 110
  */
 
-  // TODO: Implement function with default parameter
+function calculatePrice(price, taxRate = 0.2) {
+  return price + price * taxRate;
+}
 
 
 /**
@@ -74,7 +88,9 @@
  * @returns {number} Example: (5, 2) -> 2, (-1, 4) -> -1
  */
 
-  // TODO: Implement function expression
+const getSmallerNumber = function (firstNumber, secondNumber) {
+  return firstNumber <= secondNumber ? firstNumber : secondNumber;
+};
 
 
 /**
@@ -86,7 +102,17 @@
  * @returns {string} Example: 10 -> "Positive", -5 -> "Negative", 0 -> "Zero"
  */
 
-  // TODO: Implement function
+function describeNumber(number) {
+  if (number > 0) {
+    return 'Positive';
+  }
+
+  if (number < 0) {
+    return 'Negative';
+  }
+
+  return 'Zero';
+}
 
 /**
  * Task 4.9: Оголосити функцію `calculateAverage`, яка приймає два числа a і b 
@@ -96,7 +122,9 @@
  * @returns {number} Example: (4, 6) -> 5, (10, 20) -> 15
  */
 
-  // TODO: Implement function
+function calculateAverage(firstNumber, secondNumber) {
+  return (firstNumber + secondNumber) / 2;
+}
 
 
 /**
@@ -106,7 +134,9 @@
  * @returns {boolean} Example: 20 -> true, 16 -> false, 18 -> true
  */
 
-  // TODO: Implement function
+function isAdult(age) {
+  return age >= 18;
+}
 
 
 module.exports = {
