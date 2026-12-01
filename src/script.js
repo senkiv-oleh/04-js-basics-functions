@@ -5,10 +5,9 @@
  * @param {string} [name]
  * @returns {string} Example: "John" -> "Hello, John!", "" -> "Hello, Guest!"
  */
-
-  // TODO: Implement function declaration
-
-
+function greetUser(name) {
+  return name ? `Hello, ${name}!` : "Hello, Guest!";
+}
 /**
  * Task 4.2: Оголосити функцію-вираз (Function Expression) `multiply`, 
  * яка приймає два числа a і b та повертає результат їх множення.
@@ -17,7 +16,9 @@
  * @returns {number} Example: (3, 4) -> 12
  */
 
-  // TODO: Implement function expression
+  const multiply = function (a, b) {
+  return a * b;
+};
 
 
 /**
@@ -28,7 +29,7 @@
  * @returns {number} Example: 3 -> 27
  */
 
-  // TODO: Implement arrow function
+  const cube = (n) => n ** 3;
 
 
 /**
@@ -40,7 +41,11 @@
  * @returns {string} Example: (" john ", " doe ") -> "GREETING: JOHN DOE"
  */
 
-  // TODO: Implement function
+  function formatGreeting(firstName, lastName) {
+  const cleanFirst = firstName.trim().toUpperCase();
+  const cleanLast = lastName.trim().toUpperCase();
+  return `GREETING: ${cleanFirst} ${cleanLast}`;
+}
 
 
 /**
@@ -51,8 +56,7 @@
  */
 
 
-  // TODO: Implement arrow function
-
+  const isPositive = (num) => num > 0;
 
 /**
  * Task 4.6: Оголосити функцію `calculatePrice`, яка приймає ціну price та процент податку taxRate.
@@ -63,7 +67,9 @@
  * @returns {number} Example: (100) -> 120, (100, 0.1) -> 110
  */
 
-  // TODO: Implement function with default parameter
+  function calculatePrice(price, taxRate = 0.2) {
+  return price + price * taxRate;
+}
 
 
 /**
@@ -74,7 +80,9 @@
  * @returns {number} Example: (5, 2) -> 2, (-1, 4) -> -1
  */
 
-  // TODO: Implement function expression
+  const getSmallerNumber = function (a, b) {
+  return a < b ? a : b;
+};
 
 
 /**
@@ -86,7 +94,11 @@
  * @returns {string} Example: 10 -> "Positive", -5 -> "Negative", 0 -> "Zero"
  */
 
-  // TODO: Implement function
+  function describeNumber(num) {
+  if (num > 0) return "Positive";
+  if (num < 0) return "Negative";
+  return "Zero";
+}
 
 /**
  * Task 4.9: Оголосити функцію `calculateAverage`, яка приймає два числа a і b 
@@ -96,8 +108,9 @@
  * @returns {number} Example: (4, 6) -> 5, (10, 20) -> 15
  */
 
-  // TODO: Implement function
-
+  function calculateAverage(a, b) {
+  return (a + b) / 2;
+}
 
 /**
  * Task 4.10: Оголосити функцію `isAdult`, яка приймає вік людини age (число) 
@@ -106,7 +119,9 @@
  * @returns {boolean} Example: 20 -> true, 16 -> false, 18 -> true
  */
 
-  // TODO: Implement function
+  function isAdult(age) {
+  return age >= 18;
+}
 
 
 module.exports = {
